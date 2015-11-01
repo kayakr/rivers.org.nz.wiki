@@ -8,7 +8,7 @@ Welcome to the rivers.org.nz wiki!
 * ~~article~~ 197
 * book 22
 * ~~event~~ 615
-* issue 8
+* ~~issue~~ 8
 * ~~link 267~~ (won't migrate)
 * ~~media_release~~ 15
 * ~~page~~ 33
