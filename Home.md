@@ -14,7 +14,7 @@ Welcome to the rivers.org.nz wiki!
 * ~~page~~ 33
 * rivers_slide (for homepage slideshow)
 * ~~story~~ 694
-* submission 8
+* ~~submission~~ 8
 * ~~forum~~ 2869
 * ~~Users~~ 9033
 * ~~Files~~ 142358 (though image derivatives should be skipped)
