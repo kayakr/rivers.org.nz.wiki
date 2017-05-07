@@ -18,3 +18,69 @@ Welcome to the rivers.org.nz wiki!
 * ~~forum~~ 2869
 * ~~Users~~ 9033
 * ~~Files~~ 142358 (though image derivatives should be skipped)
+
+* News archive (/news), news block
+* Forums (/forum) - Buy, Sell & Swap; Access, Touring & Hazards; Off the water etc.
+  * Display file attachments on post
+  * Upload pictures on comment & display
+  * Comment notification to posters when new comments added to thread.
+  * Flag as inappropriate
+  * Forum topics block
+  * Auto-delete of Buy, Sell & Swap posts after 3 months.
+* River database (/nz)
+  * Section content type with fields for Name, Alternate Name, Region, Tags, River Name, Class (Portage), Level, Gauge, Length, Gradient, Time, Put in, Take out, Shuttle, Maps, Character, Hot tip, Description, History, Upstream of, NZWW Edition, Credits, Rating.
+  * URLs filter sections by Country, Region, River (e.g. /nz, /nz/west-coast, /nz/west-coast/waitaha, /nz/west-coast/waitaha/morgan-gorge)
+  * Section browse, with filter for region, sorting by River Name, Section Name, Class, Rating.
+  * Uses ECAN API to show flow data for river gauges in Canterbury
+  * Users can comment on each Section
+  * Section display includes links to associated events (e.g. Releases)
+* Topics - summary pages for key portfolios, typically listing Issues and Resources.
+  * /conservation
+  * /access
+  * /safety
+  * /education
+* Issue (e.g. /article/rma-reform-vs-recreation)
+  * Content type categorised by Topic
+  * Hot issues block
+* Media release content type and List of issues view
+* Submission content type + view
+* Events & calendar (/events) - shows releases, races meetings, etc.
+  * Defaults in field data from previously added event when adding new event, to ease input of multiple events.
+* ~~Links (/links) - curated set of links to useful external content (to be discontinued)~~
+* Executive list (/whitewaternz/executive)
+  * List of Executive Officers. Currently based on XML file.
+  * Executive groups - private posting & file areas (to be discontinued)
+* Incident database (/safety/db)
+  * Database of fatal and near-fatal kayaking incidents, from 1963. Currently based on XML file.
+* Gallery (/gallery)
+  * Multiple galleries, images ordered by EXIF with individual weights (for when EXIF data is missing or poor)
+* Membership management (/civicrm)
+  * Also, some pages for joining/renewing with Paypal buttons (e.g. /civicrm/contribute/transact?reset=1&id=2)
+* Blocks: 
+  * Twitter
+  * Facebook
+  * Code of Practice
+  * Accident/Incident database
+  * Topics
+  * River flows
+* Homepage slideshow
+* Search - Currently basic Drupal site search.
+* Contact (/contact) - contact form to reach various Exec officers.
+* Ads - Footer ad zone displaying Google Double Click for Publishers inventory.
+
+## Other pages of note
+* About Whitewater NZ (/about)
+* Constitution (/constitution)
+* Annual reports (/whitewaternz#Annual_Reports)
+* Membership (/membership)
+* NZ Canoeing (/NZC)
+* Code of Practice (/article/code-of-practice)
+* Terms (/terms)
+* Privacy policy (/policy)
+
+## Supporting functions
+* XML sitemap for Google etc.
+* Spam protection for account registrations via ~~Mollom (Mollom discontinued)~~, Spambot, Honeypot.
+* Global redirect (from internal paths such as node/3624 to article/perfect-storm)
+* Analytics via Google Analytics and Mint.
+* URL redirects from 627 legacy content paths
