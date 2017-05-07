@@ -2,22 +2,24 @@ Welcome to the rivers.org.nz wiki!
 
 ## Drupal 6 Migration progress
 
-* image 646
+* image (see file) 646
 * gauge 9
-* section 320
+* section 323
+* section comment 257
 * ~~article~~ 197
 * book 22
-* ~~event~~ 615
-* ~~issue~~ 8
+* ~~event~~ 741
+* ~~issue~~ 10
 * ~~link 267~~ (won't migrate)
-* ~~media_release~~ 15
-* ~~page~~ 33
+* ~~media_release~~ 17
+* ~~page~~ 34
 * rivers_slide (for homepage slideshow)
 * ~~story~~ 694
 * ~~submission~~ 8
-* ~~forum~~ 2869
-* ~~Users~~ 9033
-* ~~Files~~ 142358 (though image derivatives should be skipped)
+* ~~forum topic~~ 2,869
+* forum comment 4,759
+* ~~Users~~ 9,831
+* ~~Files~~ 142,626 (though image derivatives should be skipped)
 
 * News archive (/news), news block
 * Forums (/forum) - Buy, Sell & Swap; Access, Touring & Hazards; Off the water etc.
