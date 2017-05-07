@@ -3,7 +3,7 @@ Welcome to the rivers.org.nz wiki!
 ## Drupal 6 Migration progress
 
 * image (see file) 646
-* gauge 9
+* ~~gauge~~ 9 (won't migrate)
 * section 323
 * section comment 257
 * ~~article~~ 197
