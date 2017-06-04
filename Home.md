@@ -72,7 +72,7 @@ Welcome to the rivers.org.nz wiki!
 
 ## Other pages of note
 * About Whitewater NZ (/about)
-* Constitution (/constitution)
+* ~~Constitution (/constitution)~~
 * Annual reports (/whitewaternz#Annual_Reports)
 * Membership (/membership)
 * NZ Canoeing (/NZC)
