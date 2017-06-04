@@ -71,14 +71,14 @@ Welcome to the rivers.org.nz wiki!
 * Ads - Footer ad zone displaying Google Double Click for Publishers inventory.
 
 ## Other pages of note
-* About Whitewater NZ (/about)
+* ~~About Whitewater NZ (/about)~~
 * ~~Constitution (/constitution)~~
-* Annual reports (/whitewaternz#Annual_Reports)
-* Membership (/membership)
-* NZ Canoeing (/NZC)
+* ~~Annual reports (/whitewaternz#Annual_Reports)~~
+* ~~Membership (/membership)~~
+* ~~NZ Canoeing (/NZC)~~
 * Code of Practice (/article/code-of-practice)
-* Terms (/terms)
-* Privacy policy (/policy)
+* ~~Terms (/terms)~~
+* ~~Privacy policy (/policy)~~
 
 ## Supporting functions
 * XML sitemap for Google etc.
