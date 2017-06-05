@@ -41,19 +41,19 @@ Welcome to the rivers.org.nz wiki!
   * /access
   * /safety
   * /education
-* Issue (e.g. /article/rma-reform-vs-recreation)
+* ~~Issue (e.g. /article/rma-reform-vs-recreation)~~
   * Content type categorised by Topic
   * Hot issues block
-* Media release content type and List of issues view
-* Submission content type + view
-* Events & calendar (/events) - shows releases, races meetings, etc.
+* ~~Media release content type and List of issues view~~
+* ~~Submission content type + view~~
+* ~~Events & calendar (/events) - shows releases, races meetings, etc.~~
   * Defaults in field data from previously added event when adding new event, to ease input of multiple events.
 * ~~Links (/links) - curated set of links to useful external content (to be discontinued)~~
 * Executive list (/whitewaternz/executive)
   * List of Executive Officers. Currently based on XML file.
   * Executive groups - private posting & file areas (to be discontinued)
-* Incident database (/safety/db)
-  * Database of fatal and near-fatal kayaking incidents, from 1963. Currently based on XML file.
+* ~~Incident database (/safety/db)~~
+  * ~~Database of fatal and near-fatal kayaking incidents, from 1963. Currently based on XML file.~~
 * Gallery (/gallery)
   * Multiple galleries, images ordered by EXIF with individual weights (for when EXIF data is missing or poor)
 * Membership management (/civicrm)
@@ -76,7 +76,7 @@ Welcome to the rivers.org.nz wiki!
 * ~~Annual reports (/whitewaternz#Annual_Reports)~~
 * ~~Membership (/membership)~~
 * ~~NZ Canoeing (/NZC)~~
-* Code of Practice (/article/code-of-practice)
+* ~~Code of Practice (/article/code-of-practice)~~
 * ~~Terms (/terms)~~
 * ~~Privacy policy (/policy)~~
 
