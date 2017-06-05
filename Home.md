@@ -30,11 +30,11 @@ Welcome to the rivers.org.nz wiki!
   * Forum topics block
   * Auto-delete of Buy, Sell & Swap posts after 3 months.
 * River database (/nz)
-  * Section content type with fields for Name, Alternate Name, Region, Tags, River Name, Class (Portage), Level, Gauge, Length, Gradient, Time, Put in, Take out, Shuttle, Maps, Character, Hot tip, Description, History, Upstream of, NZWW Edition, Credits, Rating.
-  * URLs filter sections by Country, Region, River (e.g. /nz, /nz/west-coast, /nz/west-coast/waitaha, /nz/west-coast/waitaha/morgan-gorge)
-  * Section browse, with filter for region, sorting by River Name, Section Name, Class, Rating.
+  * ~~Section content type with fields for Name, Alternate Name, Region, Tags, River Name, Class (Portage), Level, Gauge, Length, Gradient, Time, Put in, Take out, Shuttle, Maps, Character, Hot tip, Description, History, Upstream of, NZWW Edition, Credits, Rating.~~
+  * ~~URLs filter sections by Country, Region, River (e.g. /nz, /nz/west-coast, /nz/west-coast/waitaha, /nz/west-coast/waitaha/morgan-gorge)~~
+  * ~~Section browse, with filter for region, sorting by River Name, Section Name, Class, Rating.~~
   * Uses ECAN API to show flow data for river gauges in Canterbury
-  * Users can comment on each Section
+  * ~~Users can comment on each Section~~
   * Section display includes links to associated events (e.g. Releases)
 * Topics - summary pages for key portfolios, typically listing Issues and Resources.
   * /conservation
