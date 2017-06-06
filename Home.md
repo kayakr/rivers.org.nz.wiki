@@ -21,9 +21,9 @@ Welcome to the rivers.org.nz wiki!
 * ~~Users~~ 9,831
 * ~~Files~~ 142,626 (though image derivatives should be skipped)
 
-* News archive (/news), news block
-* Forums (/forum) - Buy, Sell & Swap; Access, Touring & Hazards; Off the water etc.
-  * Display file attachments on post
+* ~~News archive (/news), news block~~
+* Forums (/forum) - ~~Buy, Sell & Swap; Access, Touring & Hazards; Off the water etc.~~
+  * Display file attachments on forum topic
   * Upload pictures on comment & display
   * Comment notification to posters when new comments added to thread.
   * Flag as inappropriate
@@ -50,7 +50,7 @@ Welcome to the rivers.org.nz wiki!
   * Defaults in field data from previously added event when adding new event, to ease input of multiple events.
 * ~~Links (/links) - curated set of links to useful external content (to be discontinued)~~
 * Executive list (/whitewaternz/executive)
-  * List of Executive Officers. Currently based on XML file.
+  * List of Executive Officers. Currently based on XML file. ~~Now based on CiviCRM report.~~
   * Executive groups - private posting & file areas (to be discontinued)
 * ~~Incident database (/safety/db)~~
   * ~~Database of fatal and near-fatal kayaking incidents, from 1963. Currently based on XML file.~~
@@ -83,6 +83,6 @@ Welcome to the rivers.org.nz wiki!
 ## Supporting functions
 * XML sitemap for Google etc.
 * Spam protection for account registrations via ~~Mollom (Mollom discontinued)~~, Spambot, Honeypot.
-* Global redirect (from internal paths such as node/3624 to article/perfect-storm)
+* ~~Global redirect (from internal paths such as node/3624 to article/perfect-storm)~~
 * Analytics via Google Analytics and Mint.
 * URL redirects from 627 legacy content paths
